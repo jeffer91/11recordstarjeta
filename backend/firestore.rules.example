@@ -1,0 +1,6 @@
+// NO desplegar este archivo sobre Ideas: fusionar estas reglas con las existentes.
+// El Worker usa IAM (la cuenta de servicio omite las reglas).
+// Verificar que ninguna regla amplia existente permita acceso a esta colección.
+match /11records_suscriptores/{document} {
+  allow read, write: if false;
+}
