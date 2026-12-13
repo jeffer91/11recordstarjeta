@@ -1,5 +1,146 @@
 {
-  "updatedAt": null,
-  "matches": [],
+  "updatedAt": "2026-12-13T23:00:00Z",
+  "matches": [
+    {
+      "id": "2026-27-ita-15-juventus-monza",
+      "home": "Juventus",
+      "away": "Monza",
+      "competition": "Serie A",
+      "start": "2026-12-14T14:45:00-05:00",
+      "featured": true,
+      "source": "https://sportily.app/football?date=2026-12-14",
+      "sequence": 0
+    },
+    {
+      "id": "2026-27-pl-15-hull-tottenham",
+      "home": "Hull City",
+      "away": "Tottenham",
+      "competition": "Premier League",
+      "start": "2026-12-14T15:00:00-05:00",
+      "featured": true,
+      "source": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-2026-27",
+      "sequence": 0
+    },
+    {
+      "id": "2026-27-fifa-intercontinental-2026-final",
+      "home": "Paris Saint-Germain",
+      "away": "Mamelodi Sundowns",
+      "competition": "Copa Intercontinental FIFA",
+      "start": "2026-12-16T11:00:00-05:00",
+      "featured": true,
+      "source": "https://www.fifa.com/es/tournaments/mens/intercontinentalcup/2026/articles/calendario-fixture-copa-intercontinental-2026",
+      "sequence": 0
+    },
+    {
+      "id": "2026-27-bl-14-bayern-bremen",
+      "home": "Bayern Múnich",
+      "away": "Werder Bremen",
+      "competition": "Bundesliga",
+      "start": "2026-12-18T14:30:00-05:00",
+      "featured": true,
+      "source": "https://products.bundesliga.com/fixtures",
+      "sequence": 0
+    },
+    {
+      "id": "2026-27-pl-16-brentford-newcastle",
+      "home": "Brentford",
+      "away": "Newcastle United",
+      "competition": "Premier League",
+      "start": "2026-12-19T07:30:00-05:00",
+      "featured": true,
+      "source": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-2026-27",
+      "sequence": 0
+    },
+    {
+      "id": "2026-27-bl-14-leverkusen-frankfurt",
+      "home": "Bayer Leverkusen",
+      "away": "Eintracht Frankfurt",
+      "competition": "Bundesliga",
+      "start": "2026-12-19T09:30:00-05:00",
+      "featured": true,
+      "source": "https://products.bundesliga.com/fixtures",
+      "sequence": 0
+    },
+    {
+      "id": "2026-27-pl-16-mancity-hull",
+      "home": "Manchester City",
+      "away": "Hull City",
+      "competition": "Premier League",
+      "start": "2026-12-19T10:00:00-05:00",
+      "featured": true,
+      "source": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-2026-27",
+      "sequence": 0
+    },
+    {
+      "id": "2026-27-pl-16-liverpool-tottenham",
+      "home": "Liverpool",
+      "away": "Tottenham",
+      "competition": "Premier League",
+      "start": "2026-12-19T12:30:00-05:00",
+      "featured": true,
+      "source": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-2026-27",
+      "sequence": 0
+    },
+    {
+      "id": "2026-27-bl-14-leipzig-dortmund",
+      "home": "RB Leipzig",
+      "away": "Borussia Dortmund",
+      "competition": "Bundesliga",
+      "start": "2026-12-19T12:30:00-05:00",
+      "featured": true,
+      "source": "https://products.bundesliga.com/fixtures",
+      "sequence": 0
+    },
+    {
+      "id": "2026-27-laliga-17-osasuna-villarreal",
+      "home": "Osasuna",
+      "away": "Villarreal",
+      "competition": "LaLiga",
+      "start": "2026-12-19T12:30:00-05:00",
+      "featured": true,
+      "source": "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-17",
+      "sequence": 0
+    },
+    {
+      "id": "2026-27-laliga-17-barcelona-sociedad",
+      "home": "FC Barcelona",
+      "away": "Real Sociedad",
+      "competition": "LaLiga",
+      "start": "2026-12-19T15:00:00-05:00",
+      "featured": true,
+      "source": "https://www.laliga.com/laliga-easports/resultados/2026-27/jornada-17",
+      "sequence": 0
+    },
+    {
+      "id": "2026-27-laliga-17-celta-atletico",
+      "home": "Celta de Vigo",
+      "away": "Atlético de Madrid",
+      "competition": "LaLiga",
+      "start": "2026-12-20T10:15:00-05:00",
+      "featured": true,
+      "source": "https://www.razonysaber.com/laliga/laliga-partidos-semana-14-20-diciembre-2026/",
+      "sequence": 0
+    },
+    {
+      "id": "2026-27-pl-16-arsenal-manutd",
+      "home": "Arsenal",
+      "away": "Manchester United",
+      "competition": "Premier League",
+      "start": "2026-12-20T11:30:00-05:00",
+      "featured": true,
+      "source": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-2026-27",
+      "sequence": 0
+    },
+    {
+      "id": "2026-27-laliga-17-deportivo-realmadrid",
+      "home": "Deportivo de La Coruña",
+      "away": "Real Madrid",
+      "competition": "LaLiga",
+      "start": "2026-12-20T15:00:00-05:00",
+      "featured": true,
+      "source": "https://www.razonysaber.com/laliga/laliga-partidos-semana-14-20-diciembre-2026/",
+      "sequence": 0
+    }
+  ],
   "calendars": []
 }
