@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T23:00:00Z",
+  "updatedAt": "2026-12-20T22:57:20Z",
   "matches": [
     {
       "id": "2026-27-ita-15-juventus-monza",
@@ -139,6 +139,186 @@
       "start": "2026-12-20T15:00:00-05:00",
       "featured": true,
       "source": "https://www.razonysaber.com/laliga/laliga-partidos-semana-14-20-diciembre-2026/",
+      "sequence": 0
+    },
+    {
+      "id": "2026-27-spl-9-alriyadh-alhilal",
+      "home": "Al Riyadh",
+      "away": "Al Hilal",
+      "competition": "Saudi Pro League",
+      "start": "2026-12-21T09:45:00-05:00",
+      "featured": true,
+      "source": "https://images.spl.com.sa/image/private/fl_attachment/prd/m54jmnwpd2embhoz8bvb.pdf#page=6",
+      "sequence": 0
+    },
+    {
+      "id": "2026-27-pt-15-rioave-benfica",
+      "home": "Rio Ave",
+      "away": "Benfica",
+      "competition": "Liga Portugal",
+      "start": "2026-12-21T13:45:00-05:00",
+      "featured": true,
+      "source": "https://www.ligaportugal.pt/news/29180/schedules-confirmed-until-matchweek-18",
+      "sequence": 0
+    },
+    {
+      "id": "2026-27-pl-16-chelsea-villa",
+      "home": "Chelsea",
+      "away": "Aston Villa",
+      "competition": "Premier League",
+      "start": "2026-12-21T15:00:00-05:00",
+      "featured": true,
+      "source": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-2026-27",
+      "sequence": 0
+    },
+    {
+      "id": "2026-27-laliga-17-athletic-betis",
+      "home": "Athletic Club",
+      "away": "Real Betis",
+      "competition": "LaLiga",
+      "start": "2026-12-21T15:00:00-05:00",
+      "featured": true,
+      "source": "https://www.laliga.com/clubes/athletic-club/proximos-partidos",
+      "sequence": 0
+    },
+    {
+      "id": "2026-27-pt-15-famalicao-porto",
+      "home": "Famalicão",
+      "away": "FC Porto",
+      "competition": "Liga Portugal",
+      "start": "2026-12-21T15:45:00-05:00",
+      "featured": true,
+      "source": "https://www.ligaportugal.pt/news/29180/schedules-confirmed-until-matchweek-18",
+      "sequence": 0
+    },
+    {
+      "id": "2026-27-pt-15-braga-academico",
+      "home": "SC Braga",
+      "away": "Académico",
+      "competition": "Liga Portugal",
+      "start": "2026-12-22T13:45:00-05:00",
+      "featured": true,
+      "source": "https://www.ligaportugal.pt/news/29180/schedules-confirmed-until-matchweek-18",
+      "sequence": 0
+    },
+    {
+      "id": "2026-27-pt-15-sporting-estoril",
+      "home": "Sporting CP",
+      "away": "Estoril Praia",
+      "competition": "Liga Portugal",
+      "start": "2026-12-22T15:45:00-05:00",
+      "featured": true,
+      "source": "https://www.ligaportugal.pt/news/29180/schedules-confirmed-until-matchweek-18",
+      "sequence": 0
+    },
+    {
+      "id": "2026-27-pl-17-villa-leeds",
+      "home": "Aston Villa",
+      "away": "Leeds United",
+      "competition": "Premier League",
+      "start": "2026-12-26T07:30:00-05:00",
+      "featured": true,
+      "source": "https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released",
+      "sequence": 0
+    },
+    {
+      "id": "2026-27-pl-17-everton-sunderland",
+      "home": "Everton",
+      "away": "Sunderland",
+      "competition": "Premier League",
+      "start": "2026-12-26T10:00:00-05:00",
+      "featured": true,
+      "source": "https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released",
+      "sequence": 0
+    },
+    {
+      "id": "2026-27-pl-17-fulham-brighton",
+      "home": "Fulham",
+      "away": "Brighton",
+      "competition": "Premier League",
+      "start": "2026-12-26T10:00:00-05:00",
+      "featured": true,
+      "source": "https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released",
+      "sequence": 0
+    },
+    {
+      "id": "2026-27-pl-17-ipswich-brentford",
+      "home": "Ipswich Town",
+      "away": "Brentford",
+      "competition": "Premier League",
+      "start": "2026-12-26T10:00:00-05:00",
+      "featured": true,
+      "source": "https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released",
+      "sequence": 0
+    },
+    {
+      "id": "2026-27-pl-17-tottenham-bournemouth",
+      "home": "Tottenham",
+      "away": "Bournemouth",
+      "competition": "Premier League",
+      "start": "2026-12-26T10:00:00-05:00",
+      "featured": true,
+      "source": "https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released",
+      "sequence": 0
+    },
+    {
+      "id": "2026-27-pl-17-hull-liverpool",
+      "home": "Hull City",
+      "away": "Liverpool",
+      "competition": "Premier League",
+      "start": "2026-12-26T12:30:00-05:00",
+      "featured": true,
+      "source": "https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released",
+      "sequence": 0
+    },
+    {
+      "id": "2026-27-pl-17-newcastle-mancity",
+      "home": "Newcastle United",
+      "away": "Manchester City",
+      "competition": "Premier League",
+      "start": "2026-12-26T15:00:00-05:00",
+      "featured": true,
+      "source": "https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released",
+      "sequence": 0
+    },
+    {
+      "id": "2026-27-pl-17-coventry-chelsea",
+      "home": "Coventry City",
+      "away": "Chelsea",
+      "competition": "Premier League",
+      "start": "2026-12-27T09:00:00-05:00",
+      "featured": true,
+      "source": "https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released",
+      "sequence": 0
+    },
+    {
+      "id": "2026-27-pt-16-santaclara-estrela",
+      "home": "Santa Clara",
+      "away": "Estrela Amadora",
+      "competition": "Liga Portugal",
+      "start": "2026-12-27T10:30:00-05:00",
+      "featured": true,
+      "source": "https://www.ligaportugal.pt/news/29180/schedules-confirmed-until-matchweek-18",
+      "sequence": 0
+    },
+    {
+      "id": "2026-27-pl-17-manutd-forest",
+      "home": "Manchester United",
+      "away": "Nottingham Forest",
+      "competition": "Premier League",
+      "start": "2026-12-27T11:30:00-05:00",
+      "featured": true,
+      "source": "https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released",
+      "sequence": 0
+    },
+    {
+      "id": "2026-27-pl-17-palace-arsenal",
+      "home": "Crystal Palace",
+      "away": "Arsenal",
+      "competition": "Premier League",
+      "start": "2026-12-27T14:00:00-05:00",
+      "featured": true,
+      "source": "https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released",
       "sequence": 0
     }
   ],
